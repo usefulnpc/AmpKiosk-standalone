@@ -239,4 +239,4 @@ Made by [@usefulnpc](https://github.com/usefulnpc)
 
 ## License
 
-License information will be added once the project license has been selected. Until then, do not assume that the repository is open for redistribution or reuse.
+AMP is licensed under the GNU General Public License v3.0 (GPL-3.0).
