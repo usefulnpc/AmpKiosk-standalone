@@ -1,130 +1,82 @@
 # AMP v2
 
-**A native Android music player built with Kotlin.**
+**AMP** is a native Android music player built with Kotlin, designed to provide a complete music-listening experience with a clean interface, Spotify integration, playback controls, and customizable themes.
 
-AMP is an Android music application focused on providing a modern, customizable and intuitive music-listening experience. Built with native Android technologies, AMP aims to combine a clean interface, flexible playback controls and music-library management in one application.
-
----
-
-## Overview
-
-AMP is designed to be more than just another music player. Its goal is to provide a cohesive music experience with a customizable interface, convenient navigation and integrated music services.
-
-The project is being developed natively for Android using Kotlin, with an emphasis on maintainability, performance and compatibility across different Android devices.
+The project is designed primarily for Android tablets while supporting modern Android devices.
 
 ## Features
 
 ### Music Experience
-- Home screen for accessing music and library content.
-- Music library browsing.
-- Album and artist detail screens.
+- Home screen with music discovery and library shortcuts.
+- Music library with album and artist browsing.
 - Search interface.
 - Now Playing screen.
 - Playback queue management.
+- Mini-player for quick playback controls.
 - Lyrics interface.
-- Mini-player for convenient playback control.
+- Downloads section.
 
-### Music Services
-- Spotify integration.
-- Music service connection interface.
-- Download management interface.
+### Spotify Integration
+- Spotify account authentication.
+- Spotify-related music discovery and search.
+- Integration with supported Spotify API features.
 
-*Availability of individual service features depends on their implementation, configuration and third-party API requirements.*
+Spotify functionality requires your own Spotify Developer application and credentials. See [Spotify Developer Setup](#spotify-developer-setup).
 
-### Interface and Customization
-- Modern native Android interface.
+### Customization
 - Light theme.
 - Dark theme.
 - AMOLED theme.
-- Custom navigation and playback components.
-- Adaptive layouts for different screen sizes and orientations.
+- Customizable application appearance.
 
-### Additional Development
-The project is actively evolving. Planned improvements include:
-- Expanded download-provider support.
-- Improved in-app audio controls.
-- Interactive accent-colour customization.
-- Further UI refinements and accessibility improvements.
-
----
-
-## Screenshots
-
-Screenshots of the application will be added here as the interface develops.
-
-| Screen | Preview |
-|---|---|
-| Home | Coming soon |
-| Library | Coming soon |
-| Search | Coming soon |
-| Now Playing | Coming soon |
-| Downloads | Coming soon |
-| Settings | Coming soon |
-
----
+### Planned Improvements
+- Improved download provider configuration.
+- Device and application volume controls.
+- Interactive accent-colour picker with hexadecimal colour input.
+- Further UI and playback improvements.
 
 ## Tech Stack
 
 | Technology | Purpose |
 |---|---|
 | Kotlin | Primary programming language |
-| Android SDK | Native Android development |
+| Android SDK | Android application development |
 | Android Views | Programmatic UI construction |
-| Gradle | Build system |
-| AndroidX | Android development libraries |
-| AndroidX Media3 | Media playback infrastructure |
-
-Additional libraries and integrations are documented in the project source and third-party notices.
-
----
+| Gradle Kotlin DSL | Build configuration |
+| AndroidX | Android compatibility and libraries |
+| AndroidX Media3 | Media playback |
 
 ## Compatibility
 
-AMP is developed for Android devices with different screen sizes and configurations.
+AMP is designed for Android devices, including tablets.
 
-The Lenovo Tab 4 10 (TB-X304L) is one of the primary reference devices used during development.
+| Device / Platform | Status |
+|---|---|
+| Lenovo Tab 4 10 (TB-X304L) | Primary development device |
+| Android 10 | Tested target |
+| Modern Android versions | Compatibility target |
+| Android 16 | Not yet verified |
 
-The project also targets compatibility with modern Android versions.
-
-Actual compatibility depends on the Android version, hardware capabilities and individual feature requirements.
-
----
+The interface is designed to support both landscape and portrait orientations.
 
 ## Getting Started
 
 ### Requirements
 
-Before building AMP, make sure you have:
-
 - Android Studio.
 - Android SDK.
 - JDK compatible with the project's Gradle configuration.
 - Git.
-- An Android emulator or physical Android device.
 
-### Clone the repository
+### Clone the Repository
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/AMP-Android.git
 ```
 
-Navigate into the project:
+Open the cloned project in Android Studio and allow Gradle to sync.
 
-```bash
-cd AMP-Android
-```
-
-### Open in Android Studio
-
-1. Launch Android Studio.
-2. Select **Open**.
-3. Choose the cloned `AMP-Android` directory.
-4. Allow Gradle Sync to complete.
-5. Select the `app` run configuration.
-6. Connect an Android device or start an emulator.
-7. Click **Run**.
-
-### Build from the command line
+### Build the Application
 
 On Windows:
 
@@ -138,13 +90,97 @@ On Linux or macOS:
 ./gradlew assembleDebug
 ```
 
-The generated debug APK can be found at:
+The debug APK will be generated at:
 
 ```text
 app/build/outputs/apk/debug/app-debug.apk
 ```
 
----
+## Spotify Developer Setup
+
+AMP's Spotify integration requires a Spotify Developer application. Each developer should create and configure their own application rather than sharing private credentials.
+
+### 1. Create a Spotify Developer Account
+
+1. Visit the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard).
+2. Sign in using your Spotify account.
+3. Open the Developer Dashboard.
+
+### 2. Create a New Application
+
+1. Select **Create app**.
+2. Enter the application details:
+
+   | Field | Suggested value |
+   |---|---|
+   | App name | AMP Android |
+   | App description | Native Android music player with Spotify integration |
+   | Website | Your project website, if available |
+   | Redirect URI | The exact URI used by AMP's authentication implementation |
+
+3. Accept the applicable terms.
+4. Create the application.
+
+### 3. Configure the Redirect URI
+
+The redirect URI is used to return the user to AMP after Spotify authentication.
+
+1. Open the newly created application in the Spotify Developer Dashboard.
+2. Navigate to its settings.
+3. Locate the **Redirect URIs** section.
+4. Add the exact redirect URI configured in AMP's Android authentication code.
+5. Save the changes.
+
+**Important:** The redirect URI must match the value used by AMP exactly. Check the authentication implementation and Android manifest for the actual callback URI. Do not substitute a random example URI.
+
+Spotify's redirect URI requirements are documented here:
+
+https://developer.spotify.com/documentation/web-api/concepts/redirect_uri
+
+### 4. Obtain Your Client ID
+
+1. Open your Spotify application in the Developer Dashboard.
+2. Locate the application's **Client ID**.
+3. Copy it.
+4. Configure it using the local configuration mechanism expected by AMP.
+
+The Client ID identifies your Spotify application. It is not a password.
+
+### 5. Configure Authentication
+
+For a native Android application, use Spotify's **Authorization Code with PKCE** flow where supported.
+
+The implementation should:
+
+- Use the Spotify Client ID.
+- Generate and retain a PKCE code verifier during authentication.
+- Validate the OAuth `state` parameter.
+- Handle the authentication callback using the configured redirect URI.
+- Store tokens securely on the device.
+- Refresh access tokens when required.
+- Request only the permissions (scopes) needed by the implemented features.
+
+**Do not put a Spotify Client Secret inside the Android application.** Credentials embedded in an APK can be extracted. A native application using PKCE should not need to embed a Client Secret.
+
+### 6. Test Spotify Integration
+
+After configuration:
+
+1. Build and install AMP.
+2. Open the Spotify integration.
+3. Start the authentication process.
+4. Sign in to Spotify.
+5. Approve the requested permissions.
+6. Confirm that Spotify redirects back to AMP.
+7. Test the available Spotify features.
+
+### Official Spotify Documentation
+
+- [Spotify Developer Dashboard](https://developer.spotify.com/dashboard)
+- [Creating and managing applications](https://developer.spotify.com/documentation/web-api/concepts/apps)
+- [Authorization concepts](https://developer.spotify.com/documentation/web-api/concepts/authorization)
+- [Authorization Code with PKCE](https://developer.spotify.com/documentation/web-api/tutorials/code-pkce-flow)
+- [Redirect URI requirements](https://developer.spotify.com/documentation/web-api/concepts/redirect_uri)
 
 ## Project Structure
 
@@ -153,78 +189,54 @@ AMP-Android/
 │
 ├── app/
 │   └── src/
-│       ├── main/
-│       │   ├── java/
-│       │   ├── res/
-│       │   └── AndroidManifest.xml
-│       │
-│       └── test/
+│       └── main/
+│           ├── java/
+│           │   └── com/amp/kiosk/
+│           ├── res/
+│           └── AndroidManifest.xml
 │
 ├── gradle/
-│
-├── .gitignore
-├── build.gradle.kts
-├── gradle.properties
 ├── gradlew
 ├── gradlew.bat
-└── settings.gradle.kts
+├── build.gradle.kts
+├── settings.gradle.kts
+├── gradle.properties
+├── .gitignore
+└── README.md
 ```
 
-The application UI is primarily constructed programmatically using native Kotlin Views.
-
----
+The exact package and resource structure may evolve as development continues.
 
 ## Development Status
 
-AMP v2 is under active development.
+AMP is actively being developed.
 
-Features, interface elements and integrations may change as development progresses.
+Existing functionality and interface components are being refined, while additional features are planned.
 
-Not every planned feature is necessarily available in the current build.
+Some integrations may require external credentials or additional configuration. Not every planned feature is necessarily implemented or fully verified.
 
-Contributions, bug reports and suggestions are welcome.
+## Security
 
----
+- Never commit API credentials, OAuth tokens, signing keys, or private configuration files.
+- Keep local configuration files out of version control.
+- Do not embed private OAuth Client Secrets in the Android application.
+- Review changes before pushing them to GitHub.
 
 ## Contributing
 
-Contributions are welcome!
+Contributions, bug reports, and suggestions are welcome.
 
-If you would like to contribute:
+Before submitting changes:
 
-1. Fork the repository.
-2. Create a new branch for your changes.
-3. Make your changes.
-4. Test your implementation.
-5. Submit a pull request with a description of your changes.
+1. Check existing issues.
+2. Keep changes focused.
+3. Test the application after modifying functionality.
+4. Avoid committing generated build files or private configuration.
 
-Please keep changes consistent with the existing architecture and visual design.
+## Author
 
----
-
-## Issues and Feedback
-
-If you encounter a bug or have a feature suggestion, please open an issue in the GitHub repository.
-
-When reporting a bug, include:
-
-- Android version.
-- Device model.
-- Steps to reproduce the issue.
-- Expected behaviour.
-- Actual behaviour.
-- Screenshots or logs, when relevant.
-
----
+Made by [@usefulnpc](https://github.com/usefulnpc)
 
 ## License
 
-The project's licensing terms will be specified in the repository's `LICENSE` file.
-
-Third-party libraries and their respective licensing information should be reviewed in `THIRD_PARTY_NOTICES.md`.
-
----
-
-**AMP v2**
-
-*Your music. Your interface. Your experience.*
+License information will be added once the project license has been selected. Until then, do not assume that the repository is open for redistribution or reuse.
