@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing scale (4dp base grid) -->
+    <dimen name="amp_space_xxs">2dp</dimen>
+    <dimen name="amp_space_xs">4dp</dimen>
+    <dimen name="amp_space_sm">8dp</dimen>
+    <dimen name="amp_space_md">16dp</dimen>
+    <dimen name="amp_space_lg">24dp</dimen>
+    <dimen name="amp_space_xl">32dp</dimen>
+    <dimen name="amp_space_xxl">48dp</dimen>
+
+    <dimen name="amp_screen_padding">20dp</dimen>
+    <dimen name="amp_screen_padding_tablet">32dp</dimen>
+    <dimen name="amp_content_max_width">1080dp</dimen>
+
+    <!-- Radii (concentric system) -->
+    <dimen name="amp_radius_sm">8dp</dimen>
+    <dimen name="amp_radius_md">12dp</dimen>
+    <dimen name="amp_radius_card">16dp</dimen>
+    <dimen name="amp_radius_lg">24dp</dimen>
+    <dimen name="amp_radius_xl">28dp</dimen>
+    <dimen name="amp_radius_pill">999dp</dimen>
+
+    <!-- Components -->
+    <dimen name="amp_min_touch">48dp</dimen>
+    <dimen name="amp_icon_sm">18dp</dimen>
+    <dimen name="amp_icon_md">24dp</dimen>
+    <dimen name="amp_icon_lg">32dp</dimen>
+    <dimen name="amp_track_art">56dp</dimen>
+    <dimen name="amp_track_row_min_height">64dp</dimen>
+    <dimen name="amp_album_card_min_width">140dp</dimen>
+    <dimen name="amp_album_grid_target">176dp</dimen>
+    <dimen name="amp_home_card_width">168dp</dimen>
+    <dimen name="amp_home_card_width_tablet">192dp</dimen>
+    <dimen name="amp_mini_player_height">64dp</dimen>
+    <dimen name="amp_mini_player_art">44dp</dimen>
+    <dimen name="amp_player_control">48dp</dimen>
+    <dimen name="amp_player_play_button">72dp</dimen>
+    <dimen name="amp_nav_rail_width">88dp</dimen>
+    <dimen name="amp_toolbar_height">64dp</dimen>
+    <dimen name="amp_card_elevation">0dp</dimen>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="amp_art_key" type="id" />
+    <item name="amp_tag_action" type="id" />
+    <item name="amp_bitmap_target" type="id" />
+</resources>

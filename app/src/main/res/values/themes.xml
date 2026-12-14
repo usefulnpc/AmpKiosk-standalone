@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- ============================================================
+         AMP base themes. Theme mode is selected by AmpTheme before
+         the Activity is created. All component colours come from
+         semantic Material 3 roles.
+         ============================================================ -->
+
+    <style name="Theme.AmpKiosk" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/amp_dark_background</item>
+        <item name="android:colorBackground">@color/amp_dark_background</item>
+        <item name="colorOnBackground">@color/amp_dark_on_surface</item>
+        <item name="colorSurface">@color/amp_dark_surface</item>
+        <item name="colorOnSurface">@color/amp_dark_on_surface</item>
+        <item name="colorSurfaceVariant">@color/amp_dark_surface_container</item>
+        <item name="colorOnSurfaceVariant">@color/amp_dark_on_surface_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/amp_dark_background</item>
+        <item name="colorSurfaceContainerLow">@color/amp_dark_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/amp_dark_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/amp_dark_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/amp_dark_surface_container_highest</item>
+        <item name="colorSurfaceInverse">@color/amp_dark_on_surface</item>
+        <item name="colorOnSurfaceInverse">@color/amp_dark_surface</item>
+        <item name="colorOutline">@color/amp_dark_outline</item>
+        <item name="colorOutlineVariant">@color/amp_dark_outline_variant</item>
+        <item name="colorPrimary">@color/amp_dark_primary</item>
+        <item name="colorOnPrimary">@color/amp_dark_on_primary</item>
+        <item name="colorPrimaryContainer">@color/amp_dark_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/amp_dark_on_primary_container</item>
+        <item name="colorSecondary">@color/amp_dark_secondary</item>
+        <item name="colorOnSecondary">@color/amp_dark_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/amp_dark_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/amp_dark_on_secondary_container</item>
+        <item name="colorTertiary">@color/amp_dark_tertiary</item>
+        <item name="colorOnTertiary">@color/amp_dark_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/amp_dark_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/amp_dark_on_tertiary_container</item>
+        <item name="colorError">@color/amp_dark_error</item>
+        <item name="colorOnError">@color/amp_dark_on_error</item>
+        <item name="colorErrorContainer">@color/amp_dark_error_container</item>
+        <item name="colorOnErrorContainer">@color/amp_dark_on_error_container</item>
+        <item name="colorControlHighlight">#33FFFFFF</item>
+        <item name="colorControlNormal">@color/amp_dark_on_surface_variant</item>
+        <item name="colorControlActivated">@color/amp_dark_primary</item>
+        <item name="android:textColorPrimary">@color/amp_dark_on_surface</item>
+        <item name="android:textColorSecondary">@color/amp_dark_on_surface_variant</item>
+        <item name="android:textColorHint">@color/amp_dark_on_surface_variant</item>
+        <item name="android:colorAccent">@color/amp_dark_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Amp.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Amp.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Amp.Large</item>
+        <item name="android:popupMenuStyle">@style/Widget.Amp.PopupMenu</item>
+    </style>
+
+    <style name="Theme.AmpKiosk.Light" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/amp_light_background</item>
+        <item name="android:colorBackground">@color/amp_light_background</item>
+        <item name="colorOnBackground">@color/amp_light_on_surface</item>
+        <item name="colorSurface">@color/amp_light_surface</item>
+        <item name="colorOnSurface">@color/amp_light_on_surface</item>
+        <item name="colorSurfaceVariant">@color/amp_light_surface_container</item>
+        <item name="colorOnSurfaceVariant">@color/amp_light_on_surface_variant</item>
+        <item name="colorSurfaceContainerLowest">#FFFFFF</item>
+        <item name="colorSurfaceContainerLow">@color/amp_light_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/amp_light_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/amp_light_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/amp_light_surface_container_highest</item>
+        <item name="colorSurfaceInverse">@color/amp_light_on_surface</item>
+        <item name="colorOnSurfaceInverse">@color/amp_light_surface</item>
+        <item name="colorOutline">@color/amp_light_outline</item>
+        <item name="colorOutlineVariant">@color/amp_light_outline_variant</item>
+        <item name="colorPrimary">@color/amp_light_primary</item>
+        <item name="colorOnPrimary">@color/amp_light_on_primary</item>
+        <item name="colorPrimaryContainer">@color/amp_light_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/amp_light_on_primary_container</item>
+        <item name="colorSecondary">@color/amp_light_secondary</item>
+        <item name="colorOnSecondary">@color/amp_light_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/amp_light_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/amp_light_on_secondary_container</item>
+        <item name="colorTertiary">@color/amp_light_tertiary</item>
+        <item name="colorOnTertiary">@color/amp_light_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/amp_light_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/amp_light_on_tertiary_container</item>
+        <item name="colorError">@color/amp_light_error</item>
+        <item name="colorOnError">@color/amp_light_on_error</item>
+        <item name="colorErrorContainer">@color/amp_light_error_container</item>
+        <item name="colorOnErrorContainer">@color/amp_light_on_error_container</item>
+        <item name="colorControlHighlight">#1F000000</item>
+        <item name="colorControlNormal">@color/amp_light_on_surface_variant</item>
+        <item name="colorControlActivated">@color/amp_light_primary</item>
+        <item name="android:textColorPrimary">@color/amp_light_on_surface</item>
+        <item name="android:textColorSecondary">@color/amp_light_on_surface_variant</item>
+        <item name="android:textColorHint">@color/amp_light_on_surface_variant</item>
+        <item name="android:colorAccent">@color/amp_light_primary</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Amp.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Amp.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Amp.Large</item>
+        <item name="android:popupMenuStyle">@style/Widget.Amp.PopupMenu</item>
+    </style>
+
+    <style name="Theme.AmpKiosk.Amoled" parent="Theme.AmpKiosk">
+        <item name="android:windowBackground">@color/amp_amoled_background</item>
+        <item name="android:colorBackground">@color/amp_amoled_background</item>
+        <item name="colorSurface">@color/amp_amoled_surface</item>
+        <item name="colorSurfaceVariant">@color/amp_amoled_surface_container</item>
+        <item name="colorSurfaceContainerLowest">@color/amp_amoled_background</item>
+        <item name="colorSurfaceContainerLow">@color/amp_amoled_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/amp_amoled_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/amp_amoled_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/amp_amoled_surface_container_highest</item>
+    </style>
+
+    <style name="Theme.AmpKiosk.MaterialYou" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">?attr/colorSurface</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Amp.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Amp.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Amp.Large</item>
+        <item name="android:popupMenuStyle">@style/Widget.Amp.PopupMenu</item>
+    </style>
+
+    <!-- Player is a full-screen dialog; light/dark variants keep widgets
+         readable regardless of the chosen AMP theme. -->
+    <style name="Theme.AmpKiosk.PlayerDialog" parent="Theme.Material3.Dark.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:windowAnimationStyle">@style/Animation.Amp.Player</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+    </style>
+
+    <style name="Theme.AmpKiosk.PlayerDialog.Light" parent="Theme.Material3.Light.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:windowAnimationStyle">@style/Animation.Amp.Player</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+    </style>
+
+    <!-- Bottom sheets (queue, downloads) follow the active AMP theme mode. -->
+    <style name="Theme.AmpKiosk.BottomSheet" parent="Theme.Material3.Dark.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.Amp.BottomSheet</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="colorSurface">@color/amp_dark_surface</item>
+        <item name="colorSurfaceContainerLow">@color/amp_dark_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/amp_dark_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/amp_dark_surface_container_high</item>
+        <item name="colorOnSurface">@color/amp_dark_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/amp_dark_on_surface_variant</item>
+        <item name="colorOutline">@color/amp_dark_outline</item>
+    </style>
+
+    <style name="Theme.AmpKiosk.BottomSheet.Light" parent="Theme.Material3.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.Amp.BottomSheet</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="colorSurface">@color/amp_light_surface</item>
+        <item name="colorSurfaceContainerLow">@color/amp_light_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/amp_light_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/amp_light_surface_container_high</item>
+        <item name="colorOnSurface">@color/amp_light_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/amp_light_on_surface_variant</item>
+        <item name="colorOutline">@color/amp_light_outline</item>
+    </style>
+
+    <!-- Accent overlays. Applied at runtime with Theme.applyStyle for the
+         preset palette (API 31+ additionally uses content-based dynamic
+         colours). Only colour roles are overridden. -->
+    <style name="ThemeOverlay.Amp.Accent.Red" parent="">
+        <item name="colorPrimary">@color/amp_accent_red_dark</item>
+        <item name="colorOnPrimary">#690005</item>
+        <item name="colorPrimaryContainer">@color/amp_dark_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/amp_dark_on_primary_container</item>
+        <item name="colorSecondary">@color/amp_accent_red_dark</item>
+        <item name="colorOnSecondary">#690005</item>
+        <item name="colorSecondaryContainer">@color/amp_dark_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/amp_dark_on_primary_container</item>
+    </style>
+    <style name="ThemeOverlay.Amp.Accent.Red.Light" parent="">
+        <item name="colorPrimary">@color/amp_accent_red_light</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">@color/amp_light_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/amp_light_on_primary_container</item>
+        <item name="colorSecondary">@color/amp_accent_red_light</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">@color/amp_light_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/amp_light_on_primary_container</item>
+    </style>
+
+    <style name="ThemeOverlay.Amp.Accent.Purple" parent="">
+        <item name="colorPrimary">@color/amp_accent_purple_dark</item>
+        <item name="colorOnPrimary">#381E72</item>
+        <item name="colorPrimaryContainer">#4F378B</item>
+        <item name="colorOnPrimaryContainer">#EADDFF</item>
+        <item name="colorSecondary">@color/amp_accent_purple_dark</item>
+        <item name="colorOnSecondary">#381E72</item>
+        <item name="colorSecondaryContainer">#4F378B</item>
+        <item name="colorOnSecondaryContainer">#EADDFF</item>
+    </style>
+    <style name="ThemeOverlay.Amp.Accent.Purple.Light" parent="">
+        <item name="colorPrimary">@color/amp_accent_purple_light</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#EADDFF</item>
+        <item name="colorOnPrimaryContainer">#21005D</item>
+        <item name="colorSecondary">@color/amp_accent_purple_light</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#EADDFF</item>
+        <item name="colorOnSecondaryContainer">#21005D</item>
+    </style>
+
+    <style name="ThemeOverlay.Amp.Accent.Green" parent="">
+        <item name="colorPrimary">@color/amp_accent_green_dark</item>
+        <item name="colorOnPrimary">#00391A</item>
+        <item name="colorPrimaryContainer">#005323</item>
+        <item name="colorOnPrimaryContainer">#96F7A7</item>
+        <item name="colorSecondary">@color/amp_accent_green_dark</item>
+        <item name="colorOnSecondary">#00391A</item>
+        <item name="colorSecondaryContainer">#005323</item>
+        <item name="colorOnSecondaryContainer">#96F7A7</item>
+    </style>
+    <style name="ThemeOverlay.Amp.Accent.Green.Light" parent="">
+        <item name="colorPrimary">@color/amp_accent_green_light</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#A6F4B8</item>
+        <item name="colorOnPrimaryContainer">#00210B</item>
+        <item name="colorSecondary">@color/amp_accent_green_light</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#A6F4B8</item>
+        <item name="colorOnSecondaryContainer">#00210B</item>
+    </style>
+
+    <style name="ThemeOverlay.Amp.Accent.Blue" parent="">
+        <item name="colorPrimary">@color/amp_accent_blue_dark</item>
+        <item name="colorOnPrimary">#003060</item>
+        <item name="colorPrimaryContainer">#004787</item>
+        <item name="colorOnPrimaryContainer">#D6E3FF</item>
+        <item name="colorSecondary">@color/amp_accent_blue_dark</item>
+        <item name="colorOnSecondary">#003060</item>
+        <item name="colorSecondaryContainer">#004787</item>
+        <item name="colorOnSecondaryContainer">#D6E3FF</item>
+    </style>
+    <style name="ThemeOverlay.Amp.Accent.Blue.Light" parent="">
+        <item name="colorPrimary">@color/amp_accent_blue_light</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#D6E3FF</item>
+        <item name="colorOnPrimaryContainer">#001B3D</item>
+        <item name="colorSecondary">@color/amp_accent_blue_light</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#D6E3FF</item>
+        <item name="colorOnSecondaryContainer">#001B3D</item>
+    </style>
+
+    <style name="ThemeOverlay.Amp.Accent.Amber" parent="">
+        <item name="colorPrimary">@color/amp_accent_amber_dark</item>
+        <item name="colorOnPrimary">#4A3000</item>
+        <item name="colorPrimaryContainer">#694600</item>
+        <item name="colorOnPrimaryContainer">#FFE5B0</item>
+        <item name="colorSecondary">@color/amp_accent_amber_dark</item>
+        <item name="colorOnSecondary">#4A3000</item>
+        <item name="colorSecondaryContainer">#694600</item>
+        <item name="colorOnSecondaryContainer">#FFE5B0</item>
+    </style>
+    <style name="ThemeOverlay.Amp.Accent.Amber.Light" parent="">
+        <item name="colorPrimary">@color/amp_accent_amber_light</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FFDEA6</item>
+        <item name="colorOnPrimaryContainer">#271900</item>
+        <item name="colorSecondary">@color/amp_accent_amber_light</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#FFDEA6</item>
+        <item name="colorOnSecondaryContainer">#271900</item>
+    </style>
+
+    <style name="ThemeOverlay.Amp.Accent.Teal" parent="">
+        <item name="colorPrimary">@color/amp_accent_teal_dark</item>
+        <item name="colorOnPrimary">#00382F</item>
+        <item name="colorPrimaryContainer">#005046</item>
+        <item name="colorOnPrimaryContainer">#9CF3DD</item>
+        <item name="colorSecondary">@color/amp_accent_teal_dark</item>
+        <item name="colorOnSecondary">#00382F</item>
+        <item name="colorSecondaryContainer">#005046</item>
+        <item name="colorOnSecondaryContainer">#9CF3DD</item>
+    </style>
+    <style name="ThemeOverlay.Amp.Accent.Teal.Light" parent="">
+        <item name="colorPrimary">@color/amp_accent_teal_light</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#9CF3DD</item>
+        <item name="colorOnPrimaryContainer">#00201C</item>
+        <item name="colorSecondary">@color/amp_accent_teal_light</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#9CF3DD</item>
+        <item name="colorOnSecondaryContainer">#00201C</item>
+    </style>
+</resources>

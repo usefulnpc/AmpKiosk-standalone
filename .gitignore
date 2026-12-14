@@ -1,0 +1,31 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+# Build outputs
+/build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+# Signing / secrets (never commit)
+*.keystore
+*.jks
+key.properties
+google-services.json
+
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+
+*.iml
+*.log
+*.apk
+*.aab
+
+*.zip
+.DS_Store
+Thumbs.db

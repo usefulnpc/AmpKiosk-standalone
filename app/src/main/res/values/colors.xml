@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================================
+         AMP semantic colour system.
+         Each role exists for the fixed dark, light and AMOLED themes.
+         Dynamic (Material You) colours are applied at runtime.
+         ============================================================ -->
+
+    <!-- Dark theme -->
+    <color name="amp_dark_background">#0F0F13</color>
+    <color name="amp_dark_surface">#15151A</color>
+    <color name="amp_dark_surface_container_low">#1A1A20</color>
+    <color name="amp_dark_surface_container">#202028</color>
+    <color name="amp_dark_surface_container_high">#272730</color>
+    <color name="amp_dark_surface_container_highest">#30303A</color>
+    <color name="amp_dark_on_surface">#F3EFF4</color>
+    <color name="amp_dark_on_surface_variant">#BDB6C2</color>
+    <color name="amp_dark_outline">#8E8694</color>
+    <color name="amp_dark_outline_variant">#403B46</color>
+    <color name="amp_dark_primary">#FFB4AB</color>
+    <color name="amp_dark_on_primary">#690005</color>
+    <color name="amp_dark_primary_container">#7F2A22</color>
+    <color name="amp_dark_on_primary_container">#FFDAD6</color>
+    <color name="amp_dark_secondary">#FFB77C</color>
+    <color name="amp_dark_on_secondary">#4A2800</color>
+    <color name="amp_dark_secondary_container">#623C16</color>
+    <color name="amp_dark_on_secondary_container">#FFDCC2</color>
+    <color name="amp_dark_tertiary">#7FD6C2</color>
+    <color name="amp_dark_on_tertiary">#00382F</color>
+    <color name="amp_dark_tertiary_container">#005046</color>
+    <color name="amp_dark_on_tertiary_container">#9CF3DD</color>
+    <color name="amp_dark_error">#FFB4AB</color>
+    <color name="amp_dark_on_error">#690005</color>
+    <color name="amp_dark_error_container">#93000A</color>
+    <color name="amp_dark_on_error_container">#FFDAD6</color>
+    <color name="amp_dark_success">#8EDB9B</color>
+    <color name="amp_dark_on_success">#003910</color>
+    <color name="amp_dark_warning">#FFD37A</color>
+    <color name="amp_dark_on_warning">#452B00</color>
+    <color name="amp_dark_scrim">#000000</color>
+
+    <!-- Light theme -->
+    <color name="amp_light_background">#FBF8FC</color>
+    <color name="amp_light_surface">#FBF8FC</color>
+    <color name="amp_light_surface_container_low">#F5F1F7</color>
+    <color name="amp_light_surface_container">#EFEAF2</color>
+    <color name="amp_light_surface_container_high">#E9E3EC</color>
+    <color name="amp_light_surface_container_highest">#E3DDE7</color>
+    <color name="amp_light_on_surface">#1B1B1F</color>
+    <color name="amp_light_on_surface_variant">#4A454E</color>
+    <color name="amp_light_outline">#7B757E</color>
+    <color name="amp_light_outline_variant">#CCC5CF</color>
+    <color name="amp_light_primary">#B3261E</color>
+    <color name="amp_light_on_primary">#FFFFFF</color>
+    <color name="amp_light_primary_container">#F9DEDC</color>
+    <color name="amp_light_on_primary_container">#410002</color>
+    <color name="amp_light_secondary">#8B5000</color>
+    <color name="amp_light_on_secondary">#FFFFFF</color>
+    <color name="amp_light_secondary_container">#FFDCC2</color>
+    <color name="amp_light_on_secondary_container">#2C1600</color>
+    <color name="amp_light_tertiary">#00695C</color>
+    <color name="amp_light_on_tertiary">#FFFFFF</color>
+    <color name="amp_light_tertiary_container">#9CF3DD</color>
+    <color name="amp_light_on_tertiary_container">#00201C</color>
+    <color name="amp_light_error">#BA1A1A</color>
+    <color name="amp_light_on_error">#FFFFFF</color>
+    <color name="amp_light_error_container">#FFDAD6</color>
+    <color name="amp_light_on_error_container">#410002</color>
+    <color name="amp_light_success">#1B6B2A</color>
+    <color name="amp_light_on_success">#FFFFFF</color>
+    <color name="amp_light_warning">#7A4E00</color>
+    <color name="amp_light_on_warning">#FFFFFF</color>
+    <color name="amp_light_scrim">#000000</color>
+
+    <!-- AMOLED theme surfaces (roles shared with dark) -->
+    <color name="amp_amoled_background">#000000</color>
+    <color name="amp_amoled_surface">#050506</color>
+    <color name="amp_amoled_surface_container_low">#0B0B0E</color>
+    <color name="amp_amoled_surface_container">#121216</color>
+    <color name="amp_amoled_surface_container_high">#1A1A20</color>
+    <color name="amp_amoled_surface_container_highest">#222229</color>
+
+    <!-- AMP accent presets. Stored values are the vivid swatches shown in
+         Settings; AmpTheme resolves a readable tone for the active theme. -->
+    <color name="amp_accent_red">#E53935</color>
+    <color name="amp_accent_purple">#B39DDB</color>
+    <color name="amp_accent_green">#1DB954</color>
+    <color name="amp_accent_blue">#2979FF</color>
+    <color name="amp_accent_amber">#FFB300</color>
+    <color name="amp_accent_teal">#00BFA5</color>
+
+    <!-- Readable accent tones per theme -->
+    <color name="amp_accent_red_dark">#FFB4AB</color>
+    <color name="amp_accent_red_light">#B3261E</color>
+    <color name="amp_accent_purple_dark">#D0BCFF</color>
+    <color name="amp_accent_purple_light">#6750A4</color>
+    <color name="amp_accent_green_dark">#7ADB8B</color>
+    <color name="amp_accent_green_light">#1B6B2A</color>
+    <color name="amp_accent_blue_dark">#A8C7FF</color>
+    <color name="amp_accent_blue_light">#0B57D0</color>
+    <color name="amp_accent_amber_dark">#FFD37A</color>
+    <color name="amp_accent_amber_light">#7A4E00</color>
+    <color name="amp_accent_teal_dark">#7FD6C2</color>
+    <color name="amp_accent_teal_light">#00695C</color>
+
+    <!-- Brand mark (waveform) -->
+    <color name="amp_brand_orange">#D98F4E</color>
+    <color name="amp_brand_ink">#100D0A</color>
+</resources>

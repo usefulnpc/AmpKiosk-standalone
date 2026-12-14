@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AMP Kiosk</string>
+    <string name="app_tagline">Your music, your room</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_spotify">Spotify</string>
+    <string name="nav_songs">Songs</string>
+    <string name="nav_albums">Albums</string>
+    <string name="nav_artists">Artists</string>
+    <string name="settings">Settings</string>
+    <string name="open_search">Search music</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="done">Done</string>
+    <string name="retry">Retry</string>
+    <string name="refresh">Refresh</string>
+    <string name="clear">Clear</string>
+    <string name="more_options">More options</string>
+
+    <!-- Common actions -->
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="play_all">Play all</string>
+    <string name="shuffle_all">Shuffle</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="repeat">Repeat</string>
+    <string name="queue">Queue</string>
+    <string name="lyrics">Lyrics</string>
+    <string name="download">Download</string>
+    <string name="play_next">Play next</string>
+    <string name="add_to_queue">Add to queue</string>
+    <string name="open_album">Go to album</string>
+    <string name="open_artist">Go to artist</string>
+    <string name="remove_from_queue">Remove from queue</string>
+    <string name="clear_queue">Clear queue</string>
+    <string name="now_playing">Now playing</string>
+    <string name="up_next">Up next</string>
+    <string name="unknown_artist">Unknown artist</string>
+    <string name="unknown_album">Unknown album</string>
+    <string name="unknown_title">Unknown title</string>
+    <string name="downloaded_music">Downloaded</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
+    <string name="home_subtitle">Ready when you are</string>
+    <string name="home_quick_shuffle">Shuffle library</string>
+    <string name="home_quick_search">Search</string>
+    <string name="home_quick_spotify">Spotify</string>
+    <string name="home_recently_added">Recently added</string>
+    <string name="home_jump_back">Jump back in</string>
+    <string name="home_albums">Your albums</string>
+    <string name="home_library_summary">Library</string>
+    <string name="home_summary_songs">%1$d songs</string>
+    <string name="home_summary_albums">%1$d albums</string>
+    <string name="home_summary_artists">%1$d artists</string>
+    <string name="home_empty_title">Your library is quiet</string>
+    <string name="home_empty_message">Add music to this device, then refresh the library to see it here.</string>
+    <string name="home_scan_action">Refresh library</string>
+    <string name="home_loading">Loading your library…</string>
+    <string name="home_no_recent">Nothing played yet</string>
+    <string name="home_no_recent_message">Start a song and it will show up here.</string>
+
+    <!-- Library -->
+    <string name="library_title">Library</string>
+
+    <string name="library_sort">Sort</string>
+    <string name="library_sort_title">Title A–Z</string>
+    <string name="library_sort_artist">Artist A–Z</string>
+    <string name="library_sort_album">Album A–Z</string>
+    <string name="library_sort_recent">Recently added</string>
+    <string name="library_empty_title">No music found</string>
+    <string name="library_empty_message">Add audio files to this device, then refresh the library.</string>
+    <string name="library_permission_title">Allow access to your music</string>
+    <string name="library_permission_message">AMP needs permission to read audio files stored on this device. Nothing is uploaded or shared.</string>
+    <string name="library_permission_action">Allow access</string>
+    <string name="library_error_title">Couldn\'t load your library</string>
+    <string name="library_error_message">The media library could not be read. Try again.</string>
+    <string name="library_loading">Scanning your music…</string>
+    <string name="library_refresh_action">Refresh</string>
+
+    <string name="library_album_songs_count">%1$d songs · %2$s</string>
+    <string name="library_album_artist">Album · %1$s</string>
+    <string name="library_sort_applied">Sorted by %1$s</string>
+    <string name="library_no_matches">No matches</string>
+
+    <!-- Search -->
+    <string name="search_title">Search</string>
+    <string name="search_hint">Search songs, artists and albums</string>
+    <string name="search_hint_spotify">Search Spotify</string>
+    <string name="search_source_local">On this device</string>
+    <string name="search_source_spotify">Spotify</string>
+    <string name="search_filter_all">All</string>
+    <string name="search_filter_songs">Songs</string>
+    <string name="search_filter_albums">Albums</string>
+    <string name="search_filter_artists">Artists</string>
+    <string name="search_recent">Recent searches</string>
+    <string name="search_clear_history">Clear history</string>
+    <string name="search_start_title">Find something to play</string>
+    <string name="search_start_message">Search your library or connected Spotify account.</string>
+    <string name="search_no_results_title">No results for “%1$s”</string>
+    <string name="search_no_results_message">Check the spelling or try a different word.</string>
+    <string name="search_local_empty_title">Your library is empty</string>
+    <string name="search_local_empty_message">Add music to this device and refresh your library.</string>
+    <string name="search_permission_title">Music access is off</string>
+    <string name="search_permission_message">Allow access to search music stored on this device.</string>
+    <string name="search_spotify_connect_title">Connect Spotify to search</string>
+    <string name="search_spotify_connect_message">Link your Spotify account to search songs and control playback on this kiosk.</string>
+    <string name="search_spotify_action">Open Spotify settings</string>
+    <string name="search_spotify_error">Spotify search failed</string>
+    <string name="search_spotify_empty">No Spotify tracks found</string>
+
+    <string name="search_section_songs">Songs</string>
+    <string name="search_section_albums">Albums</string>
+    <string name="search_section_artists">Artists</string>
+    <string name="search_requesting">Searching…</string>
+    <string name="search_submit">Search</string>
+    <string name="clear_search">Clear search</string>
+
+    <!-- Album / artist -->
+    <string name="album_title">Album</string>
+    <string name="artist_title">Artist</string>
+
+    <string name="play_album">Play album</string>
+    <string name="play_artist">Play artist</string>
+
+    <!-- Player -->
+    <string name="player_close">Close player</string>
+    <string name="player_playing_from_tablet">Playing on this tablet</string>
+    <string name="player_playing_spotify">Playing on Spotify</string>
+    <string name="player_device">%1$s</string>
+    <string name="player_spotify_device">Spotify · %1$s</string>
+    <string name="player_not_playing">Not playing</string>
+    <string name="player_no_track">Pick a song to start listening.</string>
+    <string name="player_download_lyrics">Download song &amp; lyrics</string>
+    <string name="player_share">Share song</string>
+    <string name="player_error">Playback error</string>
+    <string name="player_error_message">This track could not be played. Try another track.</string>
+    <string name="player_shuffle_on">Shuffle on</string>
+    <string name="player_shuffle_off">Shuffle off</string>
+    <string name="player_repeat_off">Repeat off</string>
+    <string name="player_repeat_all">Repeat all</string>
+    <string name="player_repeat_one">Repeat one</string>
+    <string name="player_spotify_controls_unavailable">Playback options are managed in Spotify</string>
+    <string name="player_open_queue">Open queue</string>
+    <string name="player_open_lyrics">Open lyrics</string>
+    <string name="player_artwork_description">Album artwork for %1$s</string>
+    <string name="player_device_picker">Playback device</string>
+    <string name="player_no_spotify_devices">No active Spotify devices found</string>
+    <string name="player_spotify_connect_hint">Connect Spotify to choose a playback device.</string>
+    <string name="player_progress">Playback position</string>
+    <string name="player_volume">Volume</string>
+    <string name="player_volume_down">Volume down</string>
+    <string name="player_volume_up">Volume up</string>
+    <string name="player_download_started">Preparing download…</string>
+    <string name="player_download_complete">Saved to %1$s</string>
+    <string name="player_download_url_hint">https://example.com/audio.mp3</string>
+    <string name="player_download_failed">Download failed: %1$s</string>
+  <string name="player_download_url_invalid">Enter a valid http(s) audio URL</string>
+    <string name="player_share_subject">%1$s — %2$s</string>
+    <string name="player_share_chooser">Share track</string>
+
+    <!-- Queue -->
+    <string name="queue_title">Playing queue</string>
+
+    <string name="queue_empty_title">Nothing queued</string>
+    <string name="queue_empty_message">Songs you start will appear here.</string>
+    <string name="queue_spotify_note">Spotify controls the order of its own queue.</string>
+    <string name="queue_spotify_loading">Loading Spotify queue…</string>
+    <string name="queue_spotify_error">Couldn\'t load the Spotify queue</string>
+    <string name="queue_playing">Playing</string>
+    <string name="queue_reorder_hint">Drag to reorder</string>
+    <string name="queue_clear_confirm">Remove every other track? The current song keeps playing.</string>
+    <string name="queue_play_track">Play %1$s</string>
+    <string name="queue_spotify_read_only">Spotify queue · read-only</string>
+
+    <!-- Lyrics -->
+    <string name="lyrics_title">Lyrics</string>
+    <string name="lyrics_loading">Looking for lyrics…</string>
+    <string name="lyrics_empty_title">No lyrics found</string>
+    <string name="lyrics_empty_message">AMP couldn\'t find lyrics for this track.</string>
+    <string name="lyrics_error_title">Couldn\'t load lyrics</string>
+    <string name="lyrics_error_message">Check your connection and try again.</string>
+    <string name="lyrics_synced_badge">Synced</string>
+    <string name="lyrics_unsynced_badge">Unsynced</string>
+    <string name="lyrics_local_badge">Local file</string>
+    <string name="lyrics_retry">Try again</string>
+    <string name="lyrics_no_track">Play a song to see its lyrics.</string>
+    <string name="lyrics_follow">Follow playback</string>
+
+    <!-- Spotify -->
+    <string name="spotify_title">Spotify</string>
+    <string name="spotify_connect_title">Connect your Spotify account</string>
+    <string name="spotify_connect_message">AMP uses Spotify\'s official Web API with PKCE. Your password never touches the app.</string>
+    <string name="spotify_client_id">Spotify Client ID</string>
+    <string name="spotify_client_id_hint">Paste the Client ID from your Spotify developer app</string>
+    <string name="spotify_redirect_hint">Add this redirect URI in the Spotify developer dashboard: amp://callback</string>
+    <string name="spotify_connect">Connect Spotify</string>
+    <string name="spotify_connecting">Waiting for Spotify…</string>
+    <string name="spotify_saved">Saved tracks</string>
+    <string name="spotify_search">Search Spotify</string>
+    <string name="spotify_search_hint">Search Spotify songs</string>
+    <string name="spotify_logout">Disconnect</string>
+    <string name="spotify_logout_confirm">Disconnect Spotify? Your local library is not affected.</string>
+    <string name="spotify_connected">Connected</string>
+    <string name="spotify_auth_failed">Spotify connection failed: %1$s</string>
+    <string name="spotify_session_expired">Spotify session expired. Please connect again.</string>
+    <string name="spotify_network_error">Can\'t reach Spotify. Check your connection and try again.</string>
+    <string name="spotify_empty_saved">No saved tracks found</string>
+    <string name="spotify_empty_saved_message">Save songs in Spotify to see them here.</string>
+    <string name="spotify_empty_search">Search for a song, artist or album.</string>
+    <string name="spotify_no_results">No Spotify results for “%1$s”</string>
+    <string name="spotify_added_to_queue">Added to Spotify queue</string>
+    <string name="spotify_queue_failed">Couldn\'t add to the Spotify queue</string>
+    <string name="spotify_no_active_device">Open Spotify on a device first, then try again.</string>
+    <string name="spotify_loading">Loading from Spotify…</string>
+    <string name="spotify_not_configured">Connect Spotify to use this feature.</string>
+    <string name="spotify_results">Results</string>
+    <string name="spotify_client_id_required">Enter a Spotify Client ID first.</string>
+    <string name="spotify_launch_failed">Couldn\'t open Spotify sign-in. Check that a browser is available.</string>
+    <string name="spotify_reconnect">Connect again</string>
+    <string name="spotify_play_now">Play now</string>
+    <string name="spotify_saved_error">Couldn\'t load your saved tracks</string>
+
+    <!-- Downloads -->
+    <string name="downloads_title">Downloads</string>
+    <string name="downloads_subtitle">Files saved by AMP on this device</string>
+    <string name="downloads_destination">Save folder: %1$s</string>
+    <string name="downloads_active">Active downloads</string>
+    <string name="downloads_no_active">No downloads in progress</string>
+    <string name="downloads_saved_header">Downloaded music</string>
+    <string name="downloads_empty_title">No downloads yet</string>
+    <string name="downloads_empty_message">Use the download action in the player or from a track menu. Only download media you have the right to use.</string>
+    <string name="downloads_clear_finished">Clear finished</string>
+    <string name="downloads_loading">Reading downloads…</string>
+    <string name="downloads_file_meta">%1$s · %2$s</string>
+    <string name="downloads_play_file">Play %1$s</string>
+    <string name="downloads_cancel">Cancel</string>
+    <string name="downloads_retry">Retry</string>
+    <string name="downloads_already">Already downloading</string>
+    <string name="downloads_state_resolving">Resolving…</string>
+    <string name="downloads_state_checking">Checking source…</string>
+    <string name="downloads_state_queued">Queued</string>
+    <string name="downloads_state_downloading">Downloading…</string>
+    <string name="downloads_state_processing">Saving to folder…</string>
+    <string name="downloads_state_completed">Completed</string>
+    <string name="downloads_state_failed">Failed</string>
+    <string name="downloads_state_cancelled">Cancelled</string>
+    <string name="downloads_needs_attention">Needs attention</string>
+    <string name="download_no_source_title">No downloadable source</string>
+    <string name="download_no_source_message">AMP couldn\'t find an authorized downloadable copy of this track. Spotify tracks can only be downloaded when your own spotDL server is configured in Settings. Local files and direct URLs download automatically.</string>
+    <string name="download_manual_url">Enter URL manually</string>
+    <string name="download_provider_unavailable_message">The %1$s provider is unavailable: %2$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_amoled">AMOLED black</string>
+    <string name="settings_theme_material_you">Material You (dynamic)</string>
+    <string name="settings_theme_dialog">Choose theme</string>
+    <string name="settings_accent">Accent colour</string>
+    <string name="settings_accent_dialog">Choose accent colour</string>
+    <string name="settings_accent_red">AMP Red</string>
+    <string name="settings_accent_purple">Soft Purple</string>
+    <string name="settings_accent_green">Spotify Green</string>
+    <string name="settings_accent_blue">Ocean Blue</string>
+    <string name="settings_accent_amber">Amber Gold</string>
+    <string name="settings_accent_teal">Teal</string>
+    <string name="settings_accent_invalid">Enter a valid 6-digit colour, for example #E53935</string>
+    <string name="settings_accent_reset_default">Reset to AMP Red</string>
+    <string name="settings_accent_contrast_note">AMP adjusts this colour slightly so controls stay readable on this theme.</string>
+    <string name="settings_accent_picker_sv">Saturation and brightness</string>
+    <string name="settings_accent_picker_hue">Hue</string>
+    <string name="settings_accent_preview_button">Button</string>
+    <string name="settings_accent_preview_tab">Tab</string>
+    <string name="settings_accent_note">Preset accents recolour AMP controls. Custom accents highlight navigation and player controls.</string>
+    <string name="settings_greeting">Greeting message</string>
+    <string name="settings_greeting_auto">Automatic by time of day</string>
+    <string name="settings_greeting_dialog">Home greeting</string>
+    <string name="settings_greeting_hint">e.g. Hello there, music lover</string>
+    <string name="settings_greeting_note">Shown at the top of Home instead of the automatic greeting. Leave empty to keep the time-based greeting.</string>
+    <string name="settings_playback">Playback</string>
+    <string name="settings_blur_title">Now Playing background blur</string>
+    <string name="settings_blur_value_summary">%1$d px</string>
+    <string name="settings_blur_note">Blurs the album artwork shown behind Now Playing. Set to 0 for a sharp background.</string>
+    <string name="settings_music">Music library</string>
+    <string name="settings_rescan">Rescan library</string>
+    <string name="settings_rescan_running">Scanning…</string>
+    <string name="settings_rescan_done">Library refreshed</string>
+    <string name="settings_permission">Music access</string>
+    <string name="settings_permission_ok">Granted</string>
+    <string name="settings_permission_off">Not granted — tap to allow</string>
+    <string name="settings_downloads">Downloads</string>
+    <string name="settings_download_location">Download location</string>
+    <string name="settings_spotdl">spotDL server URL</string>
+    <string name="settings_spotdl_summary_off">Not configured — Spotify audio downloads unavailable</string>
+    <string name="settings_spotdl_summary_on">%1$s</string>
+    <string name="settings_spotdl_dialog">spotDL backend URL</string>
+    <string name="settings_spotdl_message">Optional. Point AMP at your own spotDL-compatible server. AMP never downloads Spotify audio itself.</string>
+    <string name="settings_spotdl_invalid">Enter a valid http:// or https:// URL</string>
+    <string name="settings_download_location_dialog">Download location</string>
+    <string name="settings_storage_internal">Internal storage</string>
+    <string name="settings_storage_sd">SD card</string>
+    <string name="settings_storage_nas">NAS / FTP</string>
+    <string name="settings_storage_custom">Custom folder</string>
+    <string name="settings_storage_not_mounted">Not mounted</string>
+    <string name="settings_storage_not_selected">Not selected</string>
+    <string name="settings_nas_dialog">NAS / FTP destination</string>
+    <string name="settings_nas_hint">ftp://user:password@host:21/Music</string>
+    <string name="settings_nas_invalid">Enter a valid ftp:// URL</string>
+    <string name="settings_nas_note">Credentials are stored only on this device and are never written to logs.</string>
+  <string name="settings_credentials_kept">Saved credentials are reused when the host stays the same.</string>
+    <string name="settings_ftp_masked">%1$s · credentials hidden</string>
+    <string name="settings_custom_folder">Custom folder</string>
+    <string name="settings_launcher_unavailable">This device doesn\'t expose home-app settings.</string>
+    <string name="settings_rescan_error">Couldn\'t refresh the library</string>
+    <string name="settings_downloads_note">Automatic Spotify audio extraction is not supported. Downloads use local files, direct URLs, or your own spotDL server.</string>
+    <string name="settings_download_method">Download method</string>
+    <string name="settings_download_method_dialog">Download method</string>
+    <string name="provider_local_name">This device\'s library</string>
+    <string name="provider_local_desc">Copy tracks already on this device into your download folder.</string>
+    <string name="provider_direct_url_name">Direct audio URL</string>
+    <string name="provider_direct_url_desc">Download from a direct http(s) audio link attached to the track.</string>
+    <string name="provider_spotdl_name">My spotDL server</string>
+    <string name="provider_spotdl_desc">Fetch Spotify audio through a spotDL-compatible server you run yourself.</string>
+    <string name="provider_spotdl_unavailable_reason">No spotDL server URL is configured yet — set one below to enable this method.</string>
+    <string name="provider_spotflyer_name">SpotiFlyer</string>
+    <string name="provider_spotflyer_desc">Previously used SpotiFlyer; see availability note.</string>
+    <string name="provider_unavailable">Unavailable</string>
+    <string name="provider_spotflyer_unavailable_reason">Upstream is unmaintained since 2024 and resolves audio from third-party streams AMP is not authorized to use. Kept visible so the choice is explicit; pick another method.</string>
+    <string name="settings_audio">Audio</string>
+    <string name="settings_output_device">Active output device</string>
+    <string name="settings_output_open">Opens Android sound settings, where this device\'s volume controls live.</string>
+    <string name="settings_sound_unavailable">This device doesn\'t expose sound settings.</string>
+    <string name="settings_volume_title">Device media volume</string>
+    <string name="settings_volume_note">Controls this tablet\'s media volume for the active output. Some Bluetooth and USB devices use absolute or system-managed volume and can\'t be adjusted independently per app.</string>
+    <string name="volume_route_speakers">Built-in speakers</string>
+    <string name="volume_route_wired">Wired headphones</string>
+    <string name="volume_route_bluetooth">Bluetooth audio</string>
+    <string name="volume_route_usb">USB audio</string>
+    <string name="volume_route_unknown">This device</string>
+    <string name="volume_level_summary">%1$s · %2$d%%</string>
+    <string name="player_volume_route">%1$s · %2$d%%</string>
+    <string name="volume_percent">%1$d%%</string>
+    <string name="settings_kiosk">Kiosk</string>
+    <string name="settings_kiosk_launcher">Set AMP as home app</string>
+    <string name="settings_kiosk_launcher_summary">Opens Android\'s home-app settings.</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_summary">Version %1$s (%2$d)</string>
+    <string name="settings_about_dialog">AMP Kiosk</string>
+    <string name="settings_notices">Third-party notices</string>
+    <string name="settings_notices_body">AMP uses AndroidX and Jetpack Media3 (Apache 2.0), Material Components for Android (Apache 2.0), OkHttp (Apache 2.0), Glide (BSD/MIT/Apache 2.0), and the LRCLIB public lyrics API. Spotify is a trademark of Spotify AB. AMP is not affiliated with Spotify.</string>
+    <string name="settings_theme_changed">Theme updated</string>
+
+    <string name="notification_channel_playback">Playback</string>
+
+    <!-- Messages -->
+    <string name="msg_library_loading">Loading…</string>
+    <string name="msg_no_permission">Music access is required</string>
+    <string name="msg_playback_unavailable">Playback service is not ready yet. Try again.</string>
+    <string name="msg_track_play_failed">Couldn\'t play that track</string>
+  <string name="msg_no_track">Nothing to play yet</string>
+    <string name="msg_spotify_not_connected">Connect Spotify first</string>
+    <string name="msg_queue_item_removed">Removed from queue</string>
+    <string name="msg_queue_cleared">Queue cleared</string>
+    <string name="msg_queue_added">Added to queue</string>
+    <string name="msg_queue_play_next">Playing next</string>
+    <string name="msg_queue_remove_current">Can\'t remove the track that\'s playing</string>
+    <string name="msg_queue_spotify_owned">Spotify controls its own queue</string>
+    <string name="msg_queue_empty">Nothing is queued</string>
+    <string name="msg_lyrics_saved">Synced lyrics saved</string>
+    <string name="msg_lyrics_not_found">No synced lyrics found for this track</string>
+    <string name="msg_download_requires_source">No audio source available for this track</string>
+
+    <!-- Plurals -->
+    <plurals name="library_songs_count">
+        <item quantity="one">%1$d song</item>
+        <item quantity="other">%1$d songs</item>
+    </plurals>
+    <plurals name="library_albums_count">
+        <item quantity="one">%1$d album</item>
+        <item quantity="other">%1$d albums</item>
+    </plurals>
+    <plurals name="library_artists_count">
+        <item quantity="one">%1$d artist</item>
+        <item quantity="other">%1$d artists</item>
+    </plurals>
+    <plurals name="library_album_track_count">
+        <item quantity="one">%1$d track</item>
+        <item quantity="other">%1$d tracks</item>
+    </plurals>
+    <plurals name="queue_count">
+        <item quantity="one">%1$d track</item>
+        <item quantity="other">%1$d tracks</item>
+    </plurals>
+    <plurals name="search_results_count">
+        <item quantity="one">%1$d result</item>
+        <item quantity="other">%1$d results</item>
+    </plurals>
+    <plurals name="album_track_count">
+        <item quantity="one">%1$d song · %2$s</item>
+        <item quantity="other">%1$d songs · %2$s</item>
+    </plurals>
+    <plurals name="settings_rescan_found">
+        <item quantity="one">%1$d song found</item>
+        <item quantity="other">%1$d songs found</item>
+    </plurals>
+</resources>
